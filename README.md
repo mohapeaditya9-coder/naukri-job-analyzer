@@ -1,182 +1,97 @@
-<p align="center">
-  <img src="https://via.placeholder.com/1200x300/0a3871/ffffff?text=NaukriAnalyzer+%E2%80%94+IT+Job+Vacancy+%26+Salary+Trend+Analyzer" alt="NaukriAnalyzer Banner" width="100%" />
-</p>
+# NaukriAnalyzer — IT Job Vacancy & Salary Trend Analyzer
 
-<h1 align="center">NaukriAnalyzer — IT Job Vacancy & Salary Trend Analyzer</h1>
-
-<p align="center">
-  A simple full-stack web app that collects IT job listings from Naukri.com, cleans the data, saves it in SQLite, and shows easy-to-read charts, salary trends, and reports.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-3.x-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Selenium-Scraper-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
-  <img src="https://img.shields.io/badge/Pandas-Data-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-Stats-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Plotly.js-Charts-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
-  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
-</p>
+A simple full-stack web application that scrapes IT job listings from Naukri.com based on user input, cleans the data, stores it in SQLite, analyzes job and salary trends using Pandas and NumPy, and displays interactive charts and reports.
 
 ---
 
-## 📌 What This Project Does
+## Project Goal
 
-Searching for IT jobs and guessing fair salaries takes a lot of time. **NaukriAnalyzer** automates that process in one place:
-
-1. You type a **job role**, **city**, **experience**, and **number of pages**.
-2. The app scrapes job listings from **Naukri.com** automatically.
-3. It cleans messy text (salaries, cities, experience, duplicate jobs, and skill names).
-4. It saves everything in a **SQLite database** (`jobs.db`).
-5. It analyzes the data with **Pandas & NumPy** and displays **9 interactive Plotly charts**.
-6. You can search, edit, delete, and download reports as **CSV, Excel, or PDF**.
+Automatically scrape live IT job listings from Naukri.com based on user inputs (job role, location, experience, and number of pages), clean and normalize the data, store it in SQLite, analyze market trends using Pandas and NumPy, and visualize insights through interactive dashboards.
 
 ---
 
-## 🌐 Live Demo
+## Live Demo & Links
 
-- **Live App:** `[Add your deployed URL here — e.g., https://your-app.onrender.com]`
-- **GitHub Repo:** https://github.com/mohapeaditya9-coder/naukri-job-analyzer
-
----
-
-## 🎥 Demo Video
-
-> Add your demo video link here: `[https://your-demo-video-link]`
-
-<p align="center">
-  <img src="https://via.placeholder.com/800x400/0f1c32/38bdf8?text=Demo+Video+Placeholder" alt="Demo Video Placeholder" width="80%" />
-</p>
+- **GitHub Repository:** https://github.com/mohapeaditya9-coder/naukri-job-analyzer
+- **Live Demo:** Add your deployed URL here (for example, Render URL)
+- **Demo Video:** Add your demo video link here
 
 ---
 
-## 📸 Screenshots
+## Latest Scraped Dataset Snapshot
 
-| Home Page | Job Search & Scraper |
-| :---: | :---: |
-| ![Home Page](https://via.placeholder.com/600x340/0062cc/ffffff?text=Home+Page) | ![Job Search](https://via.placeholder.com/600x340/0284c7/ffffff?text=Job+Search+%26+Scraper) |
-
-| Dashboard | Analytics & Insights |
-| :---: | :---: |
-| ![Dashboard](https://via.placeholder.com/600x340/0a3871/ffffff?text=Dashboard) | ![Analytics](https://via.placeholder.com/600x340/1e40af/ffffff?text=Analytics) |
-
-| Database Admin |
-| :---: |
-| ![Database Admin](https://via.placeholder.com/900x360/0f172a/38bdf8?text=Database+Admin) |
+- **Unique Jobs:** 136
+- **Raw Scraped Rows:** 216
+- **Companies:** 78
+- **Average Salary:** ₹21.5 LPA
+- **Median Salary:** ₹17.8 LPA
+- **Salary Range:** ₹5.5–50 LPA
+- **Most Mentioned Skill:** Artificial Intelligence
+- **Dominant Work Mode:** On-site
+- **Top City:** Mumbai
 
 ---
 
-## 📊 Latest Scraped Dataset Snapshot
+## Features
 
-| Metric | Value |
-| :--- | :--- |
-| Unique Jobs | **136** |
-| Raw Scraped Rows | **216** |
-| Companies | **78** |
-| Average Salary | **₹21.5 LPA** |
-| Median Salary | **₹17.8 LPA** |
-| Salary Range | **₹5.5–50 LPA** |
-| Most Mentioned Skill | **Artificial Intelligence** |
-| Dominant Work Mode | **On-site** |
-| Top City | **Mumbai** |
-
----
-
-## ✨ Key Features
-
-- **Easy Job Scraping**
-  - Automated **Selenium + BeautifulSoup4** scraper
-  - Live progress bar while scraping
-  - Live job counter
-  - Live console logs showing each step
-- **Automatic Data Cleaning**
-  - Converts salaries into numeric **LPA**
-  - Normalizes experience ranges
-  - Removes duplicate jobs automatically
-  - Standardizes city names (e.g., `Bangalore` → `Bengaluru`)
-  - Standardizes skill acronyms (e.g., `ML` → `Machine Learning`, `aws` → `AWS`)
-- **Smart Database Control**
-  - Full **SQLite CRUD** (Add, View, Edit, Delete)
-  - **Dataset Source Switcher** to view **Scraped Only**, **All**, or **Sample** data
-- **Charts & Analytics**
-  - **9 interactive Plotly.js charts**
-  - **Pandas & NumPy** statistics (average, median, min, max, quartiles, standard deviation)
-  - **Auto-refresh** dashboard every 30 seconds
-  - Search, filter, and pagination for job listings
-- **Downloadable Reports**
-  - Export to **CSV**
-  - Export to **Excel (`.xlsx`)**
-  - Export to **PDF**
-- **Clean, Modern UI**
-  - Mobile-friendly responsive layout
-  - **Dark / Light Mode** toggle
-  - Unified collapsible **3-lines (`☰`) sidebar** on every page
-- **Testing & Quick Start**
-  - Automated unit tests using `unittest`
-  - One-click Windows launcher (`start_app.bat`)
+- Automated Selenium + BeautifulSoup4 scraper
+- Live scraping progress bar, job counter, and console logs
+- Salary normalization into LPA
+- Experience normalization
+- Duplicate removal
+- City standardization
+- Skill acronym standardization
+- Full SQLite CRUD (Create, Read, Update, Delete)
+- Dataset Source Switcher (Scraped Only / All / Sample)
+- Dashboard auto-refresh every 30 seconds
+- Search, filter, and pagination
+- 9 interactive Plotly.js charts
+- Pandas and NumPy descriptive statistics
+- CSV, Excel (`.xlsx`), and PDF export
+- Responsive UI with Dark / Light Mode toggle
+- Unified collapsible sidebar across sections
+- Unit tests using `unittest`
+- One-click Windows launcher (`start_app.bat`)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-| Part | Tools Used |
-| :--- | :--- |
-| **Frontend** | HTML5, CSS3, Bootstrap 5, Tailwind CSS v3, JavaScript, Plotly.js |
-| **Backend** | Python, Flask, Gunicorn |
-| **Database** | SQLite (`jobs.db`) |
-| **Python Libraries** | Selenium, BeautifulSoup4, Pandas, NumPy, Matplotlib, openpyxl |
-| **Testing & Tools** | `unittest`, `start_app.bat`, Git & GitHub |
+- **Frontend:** HTML5, CSS3, Bootstrap 5, Tailwind CSS v3, JavaScript, Plotly.js
+- **Backend:** Python, Flask, Gunicorn
+- **Database:** SQLite (`jobs.db`)
+- **Libraries:** Selenium, BeautifulSoup4, Pandas, NumPy, Matplotlib, openpyxl
+- **Tools:** `unittest`, `start_app.bat`, Git, GitHub
 
 ---
 
-## 🏗️ How It Works (Architecture)
+## Project Architecture
 
-```mermaid
-flowchart TB
-    U["Browser (HTML / CSS / Bootstrap / Tailwind / JS / Plotly.js)"] --> F["Flask Server (app.py)"]
-    F --> S["Scraper (scraper.py — Selenium + BeautifulSoup4)"]
-    F --> D["Database Helper (database.py)"]
-    S --> D
-    D <--> DB[("SQLite (jobs.db)")]
-    F --> A["Data Analysis (analysis.py — Pandas + NumPy)"]
-    A --> D
-    A --> V["Charts (visualization.py — Plotly.js)"]
-    V --> U
-    F --> E["Reports (CSV / Excel / PDF)"]
-```
+1. **Frontend (Browser):** HTML5, CSS3, Bootstrap 5, Tailwind CSS v3, JavaScript, and Plotly.js handle the UI, collapsible sidebar, dark/light mode, and charts.
+2. **Backend (Flask + Gunicorn):** `app.py` serves pages, API routes, background scraping, and file exports.
+3. **Scraper (`scraper.py`):** Uses Selenium and BeautifulSoup4 to collect job listings and track live scraping progress.
+4. **Database (`database.py` + `jobs.db`):** Stores job records in SQLite, prevents duplicates, separates scraped and sample rows, and handles CRUD actions.
+5. **Analysis (`analysis.py`):** Uses Pandas and NumPy to clean data, normalize values, and compute statistics.
+6. **Visualization (`visualization.py`):** Builds all 9 interactive Plotly.js charts.
 
 ---
 
-## 🔄 Step-by-Step Workflow
+## Workflow (Step by Step)
 
-```mermaid
-flowchart LR
-    A["1. Enter Role, City, Exp & Pages"] --> B["2. Scrape Naukri.com"]
-    B --> C["3. Track Progress & Logs"]
-    C --> D["4. Clean & Remove Duplicates"]
-    D --> E["5. Save to SQLite"]
-    E --> F["6. Analyze with Pandas & NumPy"]
-    F --> G["7. View Charts & Export Reports"]
-```
-
-1. **Enter Details** — Choose job role, city, experience level, and number of pages.
-2. **Scrape Jobs** — Selenium opens the pages and BeautifulSoup4 reads the job cards.
-3. **Watch Live Progress** — See the progress bar, job count, and console logs live.
-4. **Clean Data** — Fix salary, experience, city, and skill formats and drop duplicate listings.
-5. **Save Data** — Store everything in SQLite tagged as **Scraped** or **Sample**.
-6. **Analyze** — Pandas & NumPy calculate totals, averages, medians, spreads, and rankings.
-7. **Explore & Export** — View 9 interactive charts and download CSV, Excel, or PDF reports.
+1. Enter job role, city/location, experience, and number of pages.
+2. Run the Selenium + BeautifulSoup4 scraper.
+3. Watch the live progress bar, job counter, and console logs.
+4. Clean and normalize salaries, experience, cities, skills, and remove duplicates.
+5. Save the records to SQLite (`jobs.db`).
+6. Analyze the selected dataset (Scraped Only / All / Sample) with Pandas and NumPy.
+7. View interactive Plotly.js charts and export reports as CSV, Excel, or PDF.
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```text
 Naukri-web/
-├── .github/workflows/pages.yml
 ├── static/
 │   ├── css/
 │   │   ├── style.css
@@ -217,209 +132,188 @@ Naukri-web/
 
 ---
 
-## 💻 How to Install & Run
+## Installation Guide
 
 ### Option 1: Quick Start (Windows)
-1. Download or clone this repository.
-2. Install Python packages:
+
+1. Clone or download this repository.
+2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
-3. Double-click **`start_app.bat`**.
-4. Your browser will automatically open `http://127.0.0.1:5000`.
+3. Double-click `start_app.bat`.
+4. Open `http://127.0.0.1:5000` in your browser.
 
-### Option 2: Manual Setup (Windows / macOS / Linux)
+### Option 2: Manual Setup
+
 ```bash
-# 1. Clone the repo
 git clone https://github.com/mohapeaditya9-coder/naukri-job-analyzer.git
 cd naukri-job-analyzer
-
-# 2. Create a virtual environment
 python -m venv venv
 
-# 3. Activate it
-# Windows:
+# Windows
 venv\Scripts\activate
-# macOS / Linux:
+
+# macOS / Linux
 source venv/bin/activate
 
-# 4. Install required packages
 pip install -r requirements.txt
-
-# 5. Start the Flask server
 python app.py
 ```
-Then open **http://127.0.0.1:5000** in your browser.
+
+Then open `http://127.0.0.1:5000`.
 
 ---
 
-## 📦 Requirements
+## Requirements
 
-- **Python 3.x**
-- **Google Chrome** (needed for live Selenium scraping)
-- Python libraries from `requirements.txt`:
-  - `Flask`, `pandas`, `numpy`, `beautifulsoup4`, `selenium`, `plotly`, `requests`, `webdriver-manager`, `openpyxl`, `matplotlib`, `gunicorn`
-
----
-
-## 🧭 Pages & How to Use Them
-
-Open the **`☰` sidebar button** on the top-left corner of any page to switch sections, export files, or change Dark / Light Mode.
-
-| Page | Route | What You Can Do |
-| :--- | :--- | :--- |
-| **Home** | `/` | See the project overview, quick stats, and navigate anywhere |
-| **Job Search & Scraper** | `/search` | Enter role, location, experience, and pages, then scrape with live progress logs |
-| **Dashboard** | `/dashboard` | View key stats, charts, and toggle 30-second auto-refresh |
-| **Job Listings** | `/jobs` | Search, filter, and browse paginated job records |
-| **Analytics & Insights** | `/analytics` | Switch between **Scraped Only / All / Sample**, read stats, and view all 9 charts |
-| **Database Admin** | `/database` | Add, edit, delete, refresh, or clear job records in SQLite |
+- Python 3.x
+- Google Chrome (for live Selenium scraping)
+- Python packages listed in `requirements.txt`: Flask, pandas, numpy, beautifulsoup4, selenium, plotly, requests, webdriver-manager, openpyxl, matplotlib, gunicorn
 
 ---
 
-## 🧩 Core Python Files
+## Usage Instructions
 
-<details>
-<summary><b>Click to see what each file does</b></summary>
+Use the collapsible 3-lines menu button on the top-left of any page to open options and switch sections.
 
-- **`app.py`** — Main Flask server, page routes, REST APIs, and export downloads.
-- **`scraper.py`** — Scrapes Naukri.com using Selenium + BeautifulSoup4, parses salaries/experience, and tracks live progress.
-- **`database.py`** — Creates and manages the SQLite table (`jobs`), handles CRUD actions, prevents duplicate inserts, and separates scraped vs. sample rows.
-- **`analysis.py`** — Uses Pandas & NumPy to clean data, remove duplicates, normalize cities/skills, and calculate statistics.
-- **`visualization.py`** — Builds all 9 interactive Plotly.js charts.
-- **`test_app.py`** — Runs automated unit tests using `unittest`.
-- **`start_app.bat`** — One-click Windows launcher that starts the server and opens the site.
-
-</details>
+- **Home (`/`):** Project overview and quick navigation.
+- **Job Search & Scraper (`/search`):** Enter role, location, experience, and pages to scrape live jobs with progress updates and logs.
+- **Dashboard (`/dashboard`):** View key metrics, charts, and toggle 30-second auto-refresh.
+- **Job Listings (`/jobs`):** Search, filter, and paginate through stored jobs.
+- **Analytics & Insights (`/analytics`):** Switch between Scraped Only, All, and Sample datasets; view statistics, ranked tables, and all 9 charts.
+- **Database Admin (`/database`):** Add, edit, delete, refresh, or clear job records in SQLite.
 
 ---
 
-## 🧹 Data Cleaning Steps
+## Core Modules
 
-<details>
-<summary><b>Click to see how raw data is cleaned</b></summary>
-
-1. **Salary → LPA:** Converts salary text (like `12-25 Lacs PA`) into clean numbers (`min_salary`, `max_salary`, `avg_salary`).
-2. **Experience → Years:** Extracts numeric minimum and maximum years (handles ranges and `Fresher`).
-3. **Duplicate Removal:** Removes repeated listings using job links and title/company/city keys.
-4. **City Cleanup:** Removes prefixes like `Hybrid - ` and merges aliases (`Bangalore` → `Bengaluru`, `Gurugram` → `Gurgaon`, `Greater Noida` → `Noida`).
-5. **Skill Formatting:** Standardizes skill names and acronyms (`AWS`, `GCP`, `SQL`, `AI`, `NLP`, `Machine Learning`, `React.js`, `Node.js`, `PyTorch`, `PostgreSQL`).
-6. **Source Filtering:** Keeps real scraped rows separate from sample seed data.
-
-</details>
+- **`app.py`:** Flask routes, APIs, background scraper trigger, and export endpoints.
+- **`scraper.py`:** Selenium + BeautifulSoup4 scraper, parsers, and progress tracking.
+- **`database.py`:** SQLite schema, indexes, deduplicated inserts, source tracking, and CRUD methods.
+- **`analysis.py`:** Pandas and NumPy data cleaning, deduplication, and statistics.
+- **`visualization.py`:** Builds 9 Plotly.js chart definitions.
+- **`test_app.py`:** Automated `unittest` suite.
+- **`start_app.bat`:** One-click Windows launcher.
 
 ---
 
-## 📈 All 9 Interactive Charts
+## Data Cleaning Process
 
-1. **Jobs by Top Cities** — Bar chart of vacancies per city
-2. **Top Hiring Companies** — Horizontal bar chart of companies with the most openings
-3. **Salary Distribution** — Salary brackets in LPA
-4. **Experience Distribution** — Entry, Mid, Senior, and Lead split
-5. **Top In-Demand Skills** — Most requested skills across listings
-6. **Work Mode Breakdown** — On-site vs. Hybrid vs. Remote
-7. **Salary Progression by Experience** — Mean and median salary trend
-8. **Role Benchmarks** — Average salary or job count by role category
-9. **Job Posting Recency Trend** — How recently listings were posted
-
-Along with **Pandas & NumPy descriptive statistics**: average, median, minimum, maximum, Q25/Q75 quartiles, standard deviation, and salary disclosure rate.
+- **Salary normalization:** Converts salary text (such as `12-25 Lacs PA`) into numeric `min_salary`, `max_salary`, and `avg_salary` values in LPA.
+- **Experience normalization:** Extracts numeric `min_exp` and `max_exp` values from text ranges and `Fresher`.
+- **Duplicate removal:** Removes repeated jobs using job URLs and title/company/city keys.
+- **City standardization:** Removes work-mode prefixes and merges variations (e.g., `Bangalore` -> `Bengaluru`, `Gurugram` -> `Gurgaon`, `Greater Noida` -> `Noida`).
+- **Skill acronym standardization:** Normalizes common names and acronyms (e.g., `AWS`, `GCP`, `SQL`, `AI`, `NLP`, `Machine Learning`, `React.js`, `Node.js`, `PyTorch`, `PostgreSQL`).
+- **Source separation:** Keeps real scraped rows separate from sample seed data.
 
 ---
 
-## 🗄️ Database Management
+## Analytics & Dashboard Features
 
-- Stored locally in **`jobs.db`** (SQLite).
-- Add new jobs manually, edit existing records, delete single entries, or clear all data.
-- Switch easily between **Scraped Only**, **All**, and **Sample** records when viewing analytics.
+The app generates 9 interactive Plotly.js charts:
+
+1. IT Job Vacancies by Top Cities
+2. Top Hiring Companies
+3. Salary Distribution (in LPA)
+4. Experience Requirement Split
+5. Top In-Demand Technical Skills
+6. Work Mode Breakdown (On-site vs. Hybrid vs. Remote)
+7. Salary Progression by Experience
+8. Role-wise Benchmarks
+9. Job Posting Recency Trend
+
+Descriptive statistics calculated with Pandas and NumPy include average, median, minimum, maximum, Q25/Q75 quartiles, standard deviation, and salary disclosure rate.
 
 ---
 
-## 📥 Export Options
+## Database Management Features
 
-- **CSV Export** — Simple spreadsheet download for Excel or data tools
-- **Excel Export (`.xlsx`)** — Clean workbook generated with `openpyxl`
-- **PDF Export** — Downloadable report for sharing or printing
+- SQLite database (`jobs.db`) with indexed columns for fast lookups.
+- Add, view, update, and delete job records directly from the web interface.
+- Refresh view and clear or re-seed sample data when needed.
+- Switch between Scraped Only, All, and Sample records on analytics.
 
 ---
 
-## ✅ Testing
+## Export Features
 
-Run the automated unit test suite with:
+- **CSV export** for spreadsheets and data analysis tools.
+- **Excel export (`.xlsx`)** created with Pandas and `openpyxl`.
+- **PDF export** for sharing or printing reports.
+
+---
+
+## Testing
+
+Run the unit tests with:
 
 ```bash
 python test_app.py
 ```
 
-Tests verify:
-- SQLite CRUD (Add, Read, Update, Delete)
-- Salary, experience, and work-mode parsers
-- Pandas & NumPy analytics calculations
-- Plotly chart generation
-- All Flask routes and exports
-- Full API lifecycle (`clear`, `add`, `edit`, `delete`, `refresh`)
+The test suite checks database CRUD, salary/experience/work-mode parsers, analytics calculations, chart generation, Flask routes, exports, and the full API CRUD lifecycle.
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
-- Deploy the Flask app with persistent storage so everyone can use it live online.
+- Host the Flask backend with persistent storage for continuous online use.
 - Add scheduled scraping to track salary changes over time.
-- Support more job portals.
+- Support additional job portals.
 - Add user accounts and saved job lists.
 
 ---
 
-## 🎓 What I Learned
+## Learning Outcomes
 
-- Building a full-stack web app with **Python Flask** and **SQLite**
-- Web scraping dynamic pages with **Selenium** and **BeautifulSoup4**
-- Cleaning real-world messy data with **Pandas** and **NumPy**
-- Building responsive dashboards with **Bootstrap 5**, **Tailwind CSS v3**, and **Plotly.js**
-- Writing unit tests with `unittest` and configuring **Gunicorn** for deployment
-
----
-
-## ⚡ Challenges Faced
-
-- **Duplicate Job Cards:** Avoiding nested HTML wrappers that caused the same job to be scraped twice.
-- **Messy Text Data:** Cleaning inconsistent salary strings, multi-city locations, and skill naming variations.
-- **Real vs. Sample Data:** Making sure graphs and stats use real scraped records instead of default sample data.
-- **Production Setup:** Switching from Tailwind Play CDN to compiled Tailwind CSS v3 and fixing Gunicorn start configuration.
+- Building a full-stack web application with Python Flask and SQLite.
+- Scraping dynamic websites with Selenium and parsing HTML with BeautifulSoup4.
+- Cleaning and analyzing real-world datasets with Pandas and NumPy.
+- Creating responsive dashboards with Bootstrap 5, Tailwind CSS v3, and Plotly.js.
+- Writing unit tests with `unittest` and preparing Gunicorn deployment configs.
 
 ---
 
-## 🏷️ GitHub Topics
+## Challenges Faced
 
-`python` `flask` `sqlite` `selenium` `beautifulsoup4` `pandas` `numpy` `plotly` `matplotlib` `openpyxl` `gunicorn` `bootstrap5` `tailwindcss` `web-scraping` `data-analysis` `salary-trends` `job-market-analytics` `dashboard`
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork this repository
-2. Create a new branch (`git checkout -b feature/my-feature`)
-3. Commit your changes (`git commit -m "Add my feature"`)
-4. Push the branch (`git push origin feature/my-feature`)
-5. Open a Pull Request
+- Avoiding duplicate job cards caused by nested HTML elements during scraping.
+- Normalizing inconsistent salary strings, multi-city locations, and skill naming.
+- Keeping analytics strictly tied to real scraped data instead of sample seed records.
+- Moving from Tailwind Play CDN to locally compiled Tailwind CSS v3 and fixing Gunicorn config.
 
 ---
 
-## 📄 License
+## GitHub Topics
 
-This project is licensed under the **MIT License**.
-
----
-
-## 👤 Author
-
-**Aditya Mohape**  
-- GitHub: [@mohapeaditya9-coder](https://github.com/mohapeaditya9-coder)  
-- Repository: [naukri-job-analyzer](https://github.com/mohapeaditya9-coder/naukri-job-analyzer)
+`python`, `flask`, `sqlite`, `selenium`, `beautifulsoup4`, `pandas`, `numpy`, `plotly`, `matplotlib`, `openpyxl`, `gunicorn`, `bootstrap5`, `tailwindcss`, `web-scraping`, `data-analysis`, `job-market-analytics`, `salary-trends`, `dashboard`
 
 ---
 
-## 🙏 Acknowledgements
+## Contributing
 
-Thanks to the open-source projects behind this app: Flask, Gunicorn, Selenium, BeautifulSoup4, Pandas, NumPy, Matplotlib, openpyxl, Plotly.js, Bootstrap 5, and Tailwind CSS.
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/my-feature`).
+3. Commit your changes (`git commit -m "Add my feature"`).
+4. Push the branch (`git push origin feature/my-feature`).
+5. Open a Pull Request.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+## Author
+
+**Aditya Mohape**
+- GitHub: https://github.com/mohapeaditya9-coder
+- Repository: https://github.com/mohapeaditya9-coder/naukri-job-analyzer
+
+---
+
+## Acknowledgements
+
+Thanks to Flask, Gunicorn, Selenium, BeautifulSoup4, Pandas, NumPy, Matplotlib, openpyxl, Plotly.js, Bootstrap 5, and Tailwind CSS.
