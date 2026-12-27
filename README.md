@@ -13,8 +13,7 @@ Automatically scrape live IT job listings from Naukri.com based on user inputs (
 ## Live Demo & Links
 
 - **GitHub Repository:** https://github.com/mohapeaditya9-coder/naukri-job-analyzer
-- **Live Demo:** Add your deployed URL here (for example, Render URL)
-- **Demo Video:** Add your demo video link here
+- **Live Demo:** https://naukri-job-analyzer.onrender.com/
 
 ---
 
